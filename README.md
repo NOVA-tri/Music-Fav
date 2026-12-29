@@ -16,3 +16,8 @@
 ![img alt](https://github.com/NOVA-tri/Music-Fav/blob/cf584c7b6d0435c4f3706b015fbcf2974d7f650e/e850a6af940d44800207bd7cf5d2dbded6ca5c1e.jpeg)
 ![img alt](https://github.com/NOVA-tri/Music-Fav/blob/cf584c7b6d0435c4f3706b015fbcf2974d7f650e/artworks-000066174739-tnchju-t1080x1080.jpg)
 ![img alt](https://github.com/NOVA-tri/Music-Fav/blob/618cfac2d98e41cae7fe3174c7299a11396f05d5/images%20(5).jpeg)
+![img alt](https://github.com/NOVA-tri/Music-Fav/blob/06f4e25a2f98c5c3a5f132a3bed5e9e7f1b2a930/ab67616d0000b27350a7205f3278a46919cac3c5.jpeg)
+![img alt](https://github.com/NOVA-tri/Music-Fav/blob/06f4e25a2f98c5c3a5f132a3bed5e9e7f1b2a930/images%20(7).jpeg)
+![img alt](https://github.com/NOVA-tri/Music-Fav/blob/06f4e25a2f98c5c3a5f132a3bed5e9e7f1b2a930/hqdefault.jpg)
+![img alt](https://github.com/NOVA-tri/Music-Fav/blob/06f4e25a2f98c5c3a5f132a3bed5e9e7f1b2a930/images%20(9).jpeg)
+![img](https://github.com/NOVA-tri/Music-Fav/blob/06f4e25a2f98c5c3a5f132a3bed5e9e7f1b2a930/images%20(8).jpeg)
