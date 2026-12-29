@@ -10,6 +10,7 @@
 ![audio alt](https://github.com/NOVA-tri/Music-Fav/blob/d0d57a177e85a800e19dbc7477cfb97c4aaed080/NOAH%20-%20Menunggumu%20(Official%20Audio)%20%5B-pHPGuZpqQk%5D.mp3)
 ![audio alt](https://github.com/NOVA-tri/Music-Fav/blob/d0d57a177e85a800e19dbc7477cfb97c4aaed080/Peterpan%20-%20Ku%20Katakan%20Dengan%20Indah(Lirik).mp3)
 ![audio alt](https://github.com/NOVA-tri/Music-Fav/blob/d0d57a177e85a800e19dbc7477cfb97c4aaed080/Cobalah%20Mengerti%20%5BFbwWdCMra-Q%5D.mp3)
+![audio alt](https://github.com/NOVA-tri/Music-Fav/blob/d4b3f86695724b0dc6bfbbb0ff34875c5b1d3316/Dewa%2019%20-%20Laskar%20Cinta%20(Official%20Audio%20Lyric)%20%5BO1MZQevpcP0%5D.mp3)
 ![img alt](https://github.com/NOVA-tri/Music-Fav/blob/cf584c7b6d0435c4f3706b015fbcf2974d7f650e/images.jpeg)
 ![img alt](https://github.com/NOVA-tri/Music-Fav/blob/cf584c7b6d0435c4f3706b015fbcf2974d7f650e/images%20(2).jpeg)
 ![img alt](https://github.com/NOVA-tri/Music-Fav/blob/cf584c7b6d0435c4f3706b015fbcf2974d7f650e/images%20(1).jpeg)
@@ -21,3 +22,4 @@
 ![img alt](https://github.com/NOVA-tri/Music-Fav/blob/06f4e25a2f98c5c3a5f132a3bed5e9e7f1b2a930/hqdefault.jpg)
 ![img alt](https://github.com/NOVA-tri/Music-Fav/blob/06f4e25a2f98c5c3a5f132a3bed5e9e7f1b2a930/images%20(9).jpeg)
 ![img](https://github.com/NOVA-tri/Music-Fav/blob/06f4e25a2f98c5c3a5f132a3bed5e9e7f1b2a930/images%20(8).jpeg)
+![img alt](https://github.com/NOVA-tri/Music-Fav/blob/d4b3f86695724b0dc6bfbbb0ff34875c5b1d3316/Dewa_-_Laskar_Cinta.jpg)
