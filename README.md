@@ -13,6 +13,7 @@
 ![audio alt](https://github.com/NOVA-tri/Music-Fav/blob/d4b3f86695724b0dc6bfbbb0ff34875c5b1d3316/Dewa%2019%20-%20Laskar%20Cinta%20(Official%20Audio%20Lyric)%20%5BO1MZQevpcP0%5D.mp3)
 ![audio alt](https://github.com/NOVA-tri/Music-Fav/blob/cfa9d243a8c8649ec114db41f9d8be0a5159b2c0/The%201975%20-%20About%20You%20(Official).mp3)
 ![audio alt](https://github.com/NOVA-tri/Music-Fav/blob/cfa9d243a8c8649ec114db41f9d8be0a5159b2c0/Rio%20Clappy%20-%20Bunga%20Abadi%20(Official%20Lyric%20Video)%20%5BfPMB2H450iI%5D.mp3)
+![audio alt](https://github.com/NOVA-tri/Music-Fav/blob/440d9aea337e7cdb1a6a2f7795ecef03e45bd455/Nadhif%20Basalamah%20-%20Kota%20Ini%20Tak%20Sama%20Tanpamu%20(Official%20Music%20Video%20Lyric)%20%5BloOpxRE6AmE%5D.mp3)
 ![img alt](https://github.com/NOVA-tri/Music-Fav/blob/cf584c7b6d0435c4f3706b015fbcf2974d7f650e/images.jpeg)
 ![img alt](https://github.com/NOVA-tri/Music-Fav/blob/cf584c7b6d0435c4f3706b015fbcf2974d7f650e/images%20(2).jpeg)
 ![img alt](https://github.com/NOVA-tri/Music-Fav/blob/cf584c7b6d0435c4f3706b015fbcf2974d7f650e/images%20(1).jpeg)
@@ -26,4 +27,5 @@
 ![img](https://github.com/NOVA-tri/Music-Fav/blob/06f4e25a2f98c5c3a5f132a3bed5e9e7f1b2a930/images%20(8).jpeg)
 ![img alt](https://github.com/NOVA-tri/Music-Fav/blob/d4b3f86695724b0dc6bfbbb0ff34875c5b1d3316/Dewa_-_Laskar_Cinta.jpg)
 ![img alt](https://github.com/NOVA-tri/Music-Fav/blob/d74a8539fdde10deadfc7b24106aaa0cd2f41d52/60ba63411598b6a0f4c140fdfe0e63e2.1000x1000x1.png)
+![img alt](https://github.com/NOVA-tri/Music-Fav/blob/d74a8539fdde10deadfc7b24106aaa0cd2f41d52/b1bcc0d09c5a44ae56bde66ad8cbcee2.jpg)
 ![img alt](https://github.com/NOVA-tri/Music-Fav/blob/d74a8539fdde10deadfc7b24106aaa0cd2f41d52/b1bcc0d09c5a44ae56bde66ad8cbcee2.jpg)
