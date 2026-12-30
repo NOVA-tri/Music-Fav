@@ -25,3 +25,5 @@
 ![img alt](https://github.com/NOVA-tri/Music-Fav/blob/06f4e25a2f98c5c3a5f132a3bed5e9e7f1b2a930/images%20(9).jpeg)
 ![img](https://github.com/NOVA-tri/Music-Fav/blob/06f4e25a2f98c5c3a5f132a3bed5e9e7f1b2a930/images%20(8).jpeg)
 ![img alt](https://github.com/NOVA-tri/Music-Fav/blob/d4b3f86695724b0dc6bfbbb0ff34875c5b1d3316/Dewa_-_Laskar_Cinta.jpg)
+![img alt](https://github.com/NOVA-tri/Music-Fav/blob/d74a8539fdde10deadfc7b24106aaa0cd2f41d52/60ba63411598b6a0f4c140fdfe0e63e2.1000x1000x1.png)
+![img alt](https://github.com/NOVA-tri/Music-Fav/blob/d74a8539fdde10deadfc7b24106aaa0cd2f41d52/b1bcc0d09c5a44ae56bde66ad8cbcee2.jpg)
