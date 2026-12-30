@@ -11,6 +11,8 @@
 ![audio alt](https://github.com/NOVA-tri/Music-Fav/blob/d0d57a177e85a800e19dbc7477cfb97c4aaed080/Peterpan%20-%20Ku%20Katakan%20Dengan%20Indah(Lirik).mp3)
 ![audio alt](https://github.com/NOVA-tri/Music-Fav/blob/d0d57a177e85a800e19dbc7477cfb97c4aaed080/Cobalah%20Mengerti%20%5BFbwWdCMra-Q%5D.mp3)
 ![audio alt](https://github.com/NOVA-tri/Music-Fav/blob/d4b3f86695724b0dc6bfbbb0ff34875c5b1d3316/Dewa%2019%20-%20Laskar%20Cinta%20(Official%20Audio%20Lyric)%20%5BO1MZQevpcP0%5D.mp3)
+![audio alt](https://github.com/NOVA-tri/Music-Fav/blob/cfa9d243a8c8649ec114db41f9d8be0a5159b2c0/The%201975%20-%20About%20You%20(Official).mp3)
+![audio alt](https://github.com/NOVA-tri/Music-Fav/blob/cfa9d243a8c8649ec114db41f9d8be0a5159b2c0/Rio%20Clappy%20-%20Bunga%20Abadi%20(Official%20Lyric%20Video)%20%5BfPMB2H450iI%5D.mp3)
 ![img alt](https://github.com/NOVA-tri/Music-Fav/blob/cf584c7b6d0435c4f3706b015fbcf2974d7f650e/images.jpeg)
 ![img alt](https://github.com/NOVA-tri/Music-Fav/blob/cf584c7b6d0435c4f3706b015fbcf2974d7f650e/images%20(2).jpeg)
 ![img alt](https://github.com/NOVA-tri/Music-Fav/blob/cf584c7b6d0435c4f3706b015fbcf2974d7f650e/images%20(1).jpeg)
