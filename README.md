@@ -16,6 +16,7 @@
 ![audio alt](https://github.com/NOVA-tri/Music-Fav/blob/440d9aea337e7cdb1a6a2f7795ecef03e45bd455/Nadhif%20Basalamah%20-%20Kota%20Ini%20Tak%20Sama%20Tanpamu%20(Official%20Music%20Video%20Lyric)%20%5BloOpxRE6AmE%5D.mp3)
 ![audio alt](https://github.com/NOVA-tri/Music-Fav/blob/d13612d0db8278a708e644d8d1931568fccdbc87/Pamungkas%20-%20To%20The%20Bone%20(Official%20Music%20Video).mp3)
 ![audio alt](https://github.com/NOVA-tri/Music-Fav/blob/d13612d0db8278a708e644d8d1931568fccdbc87/LANY%20-%20Stuck%20(Official%20Lyric%20Video).mp3)
+[audio alt](https://github.com/NOVA-tri/Music-Fav/blob/9127238bc6a8fb22673528803cdab7acc4ea060e/Raim%20Laode%20-%20IQRO'%20(Official%20Lyric%20Video)%20%5BM7oZR-MTEZs%5D.mp3)
 ![img alt](https://github.com/NOVA-tri/Music-Fav/blob/cf584c7b6d0435c4f3706b015fbcf2974d7f650e/images.jpeg)
 ![img alt](https://github.com/NOVA-tri/Music-Fav/blob/cf584c7b6d0435c4f3706b015fbcf2974d7f650e/images%20(2).jpeg)
 ![img alt](https://github.com/NOVA-tri/Music-Fav/blob/cf584c7b6d0435c4f3706b015fbcf2974d7f650e/images%20(1).jpeg)
@@ -33,3 +34,4 @@
 ![img alt](https://github.com/NOVA-tri/Music-Fav/blob/d74a8539fdde10deadfc7b24106aaa0cd2f41d52/b1bcc0d09c5a44ae56bde66ad8cbcee2.jpg)
 ![img alt](https://github.com/NOVA-tri/Music-Fav/blob/d13612d0db8278a708e644d8d1931568fccdbc87/ab67616d0000b2731826ebf3d171e17a23f59502.jpeg)
 ![img alt](https://github.com/NOVA-tri/Music-Fav/blob/d13612d0db8278a708e644d8d1931568fccdbc87/artworks-lhjyiMGlJ8J5K36b-94RIvg-t500x500.jpg)
+![img alt](https://github.com/NOVA-tri/Music-Fav/blob/9127238bc6a8fb22673528803cdab7acc4ea060e/snapinsta-ai_3823550907523102930-1_9ec86c4b-c801-47e6-873a-19a841e1cadb.jpg)
